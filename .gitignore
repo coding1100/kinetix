@@ -15,8 +15,6 @@ __pycache__/
 *.egg-info/
 
 # Environment & secrets
-.env
-.env.*
 !.env.example
 docker-compose.env
 
@@ -26,9 +24,10 @@ docker-compose.env
 
 # IDE
 .idea/
-.vscode/
 
 # Cursor / local assets
 .cursor/
 assets/
 .playwright-mcp/
+.deploy-run
+config.bat
